@@ -70,6 +70,7 @@ Mapping tools, public Wi-Fi access, and digital transit integration.
 
 - [Naver Map (English Web Version)](https://map.naver.com/) - Essential mapping platform optimized for accurate public transit routing, walking directions, and local reviews in South Korea.
 - [KakaoMap](https://map.kakao.com/) - Popular navigation app providing real-time bus locations, driving directions, and localized point-of-interest search.
+- [Korea WiFi AutoConnect](https://koreawifi.grinda.ai/) - Free iOS and Android app that saves South Korea's public Wi-Fi networks, such as SEOUL_Secure and Public WiFi Secure, so the phone joins them automatically, and labels the buttons on Korean Wi-Fi sign-in pages in the traveler's language.
 
 ## Safety & Emergency Services
 
